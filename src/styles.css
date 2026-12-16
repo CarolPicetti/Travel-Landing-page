@@ -1,8 +1,8 @@
+
 body {
     font-family: "poppins", sans-serif;
-    background-color:#272044
+    background-color: #272044;
 }
-
 
 .container {
     max-width: 1400px;
@@ -11,28 +11,20 @@ body {
 
 .grid {
     display: grid;
-    grid-gap: 64px;
+    grid-gap: 32px;
 }
 
 .grid-2-columns {
     width: 100%;
     max-width: 100%;
     box-sizing: border-box;
-    grid-template-columns: 1fr 1fr;
-    padding: 0;
+    grid-template-columns: 1fr;
     margin: 0;
+    padding: 0;
 }
+
 .grid-3-columns-with-first-narrow {
     grid-template-columns: 1fr 2fr 2fr;
-}
-
-.grid {
-    grid-template-columns: 1fr;
-    grid-gap: 32px;
-}
-
-section {
-    padding: 30px;
 }
 
 header {
@@ -82,6 +74,7 @@ header a {
 }
 
 
+
 main {
     background-color: white;
     display: grid;
@@ -89,6 +82,8 @@ main {
     gap: 30px;
     padding: 45px;
     align-items: center;
+    box-sizing: border-box;
+    width: 100%;
 }
 
 main img {
@@ -106,7 +101,7 @@ main h2 {
     color: #272044;
     opacity: 0.3;
     text-transform: uppercase;
-    margin:0;
+    margin: 0;
 }
 
 main h3 {
@@ -118,25 +113,32 @@ main h3 {
 }
 
 main p {
-    font-style: normal;
     font-weight: 400;
     font-size: 16px;
     line-height: 1.5;
-    color:#272044;
+    color: #272044;
     opacity: 0.7;
 }
 
-section {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 100px 0;
-}
- footer {
+
+
+footer {
     color: white;
     background-image: linear-gradient(rgba(39,32,68,0.7), rgba(39,32,68,0.7)), url('../images/japanbkfooter.jpg');
     background-repeat: no-repeat;
     background-size: cover;
- }
+}
+
+footer section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 100px 30px;
+    box-sizing: border-box;
+}
+
+footer .grid {
+    grid-template-columns: 1fr 2fr 2fr;
+}
 
 footer h3 {
     font-weight: 700;
@@ -154,9 +156,10 @@ footer p {
 footer ul {
     padding: 0;
 }
+
 footer li {
     list-style: none;
-    margin:0;
+    margin: 0;
     padding: 0;
 }
 
@@ -164,21 +167,30 @@ footer a {
     color: white;
     opacity: 0.8;
 }
+
+
 @media (max-width: 960px) {
     header {
         padding: 60px 0;
     }
+
     header h1 {
         font-size: 48px;
     }
+
     header h2 {
         font-size: 20px;
     }
+
     header h3 {
         font-size: 12px;
     }
 
     main {
+        grid-template-columns: 1fr;
+    }
+
+    footer .grid {
         grid-template-columns: 1fr;
     }
 }
